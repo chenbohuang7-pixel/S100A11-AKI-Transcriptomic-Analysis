@@ -1,0 +1,16 @@
+# Compatible installation ranges; not a frozen environment or a full lockfile.
+# Exact versions used by a real run are recorded in its environment.json.
+numpy>=1.26,<3
+pandas>=2.2,<4
+scipy>=1.11,<2
+anndata>=0.10,<0.14
+scanpy>=1.10,<2
+h5py>=3.10,<4
+matplotlib>=3.9,<4
+scrublet>=0.2.3,<0.3
+igraph>=0.11,<2
+leidenalg>=0.10,<1
+scikit-image>=0.22,<1
+scikit-learn>=1.4,<2
+umap-learn>=0.5.6,<0.6
+seaborn>=0.13,<1

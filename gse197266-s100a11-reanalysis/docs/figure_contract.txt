@@ -1,0 +1,12 @@
+Python/matplotlib exclusively renders all figures. Statistical fitting uses R/edgeR.
+Purpose: inspect raw-UMI quality, new kidney/PT cell identities, and sample-level
+target-state enrichment without assuming a positive result.
+Quantitative panels: QC by sample; UMAP and marker expression for annotation;
+paired sample expression, sample differences and edgeR target-state effects;
+all-PT injury/control expression. Gene-wise z-scores are labeled explicitly.
+Export: PDF/SVG with editable text and PNG previews, plus source CSVs/legends.
+No fabricated biological values, automatic significance claims or confidence
+intervals. q(BH4) and genome-wide FDR are distinct. UMAP point layers are
+rasterized for manageable file size; text remains vector. Tests/figures executed
+on synthetic fixtures are software checks only and must never be presented as
+experimental results. No biological result figures are bundled before real data run.

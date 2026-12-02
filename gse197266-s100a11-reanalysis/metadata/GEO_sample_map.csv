@@ -1,0 +1,13 @@
+GSM,title,SRX,relation_lines
+GSM5911966,Control rep1,SRX13850302,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146043 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850302
+GSM5911967,Contro rep2,SRX13850303,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146044 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850303
+GSM5911968,CP rep1,SRX13850306,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146045 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850306
+GSM5911969,CP rep2,SRX13850307,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146046 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850307
+GSM5911970,FA rep1,SRX13850308,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146047 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850308
+GSM5911971,FA rep2,SRX13850309,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146048 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850309
+GSM5911972,IRI rep1,SRX13850310,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146049 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850310
+GSM5911973,IRI rep2,SRX13850311,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146050 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850311
+GSM5911974,SO rep1,SRX13850312,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146051 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850312
+GSM5911975,SO rep2,SRX13850313,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146052 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850313
+GSM5911976,UUO rep1,SRX13850304,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146053 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850304
+GSM5911977,UUO rep2,SRX13850305,!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN25146054 | !Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX13850305

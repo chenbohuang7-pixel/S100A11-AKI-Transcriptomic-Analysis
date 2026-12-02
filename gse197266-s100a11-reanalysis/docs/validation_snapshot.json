@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-02",
+  "python_syntax": "PASS",
+  "R_syntax": "PASS",
+  "plan_and_dependency_preflight": "PASS",
+  "software_tests": {
+    "test_methods_passed": 4,
+    "raw_fractional_negative_nonfinite_rejection": "PASS",
+    "exact_count_conservation_and_sample_alignment": "PASS",
+    "checkpoint_modified_output_rejection": "PASS",
+    "edgeR_16_by_12_paired_design_rank": "PASS on synthetic software fixture",
+    "target_gene_BH_family_and_genomewide_FDR_fields": "PASS on synthetic software fixture",
+    "insufficient_model_samples_reported_untested": "PASS on synthetic software fixture",
+    "PDF_SVG_PNG_and_sample_source_export": "PASS on temporary synthetic software fixture"
+  },
+  "new_FASTQ_alignment": "NOT_RUN",
+  "real_data_full_QC_doublet_clustering": "NOT_RUN",
+  "corrected_biological_pseudobulk_results": "NOT_PRODUCED",
+  "current_missing_dependencies": ["scrublet", "igraph", "leidenalg", "Cell Ranger"],
+  "external_requirements": ["Linux/WSL/HPC for Cell Ranger", "documented GRCm38 reference", "FASTQ read-role inspection"],
+  "annotation_inputs": ["new kidney clusters supported as PT", "new PT clusters supported as injury-associated state"],
+  "warning": "Software tests are not experimental results. Prior integer-cast normalized GEO input and prior inference remain invalid."
+}

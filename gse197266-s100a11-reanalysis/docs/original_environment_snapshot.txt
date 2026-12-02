@@ -1,0 +1,15 @@
+# Core versions observed locally. Other dependencies are requirements, not a lockfile.
+anndata==0.13.2
+scanpy==1.12.3
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.0
+h5py
+matplotlib
+scrublet
+igraph
+leidenalg
+scikit-image
+umap-learn
+seaborn
+# R requirements: edgeR, limma, statmod, jsonlite; see README_ZH.txt.

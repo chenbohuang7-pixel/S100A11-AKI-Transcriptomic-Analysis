@@ -1,0 +1,28 @@
+[
+  {
+    "file": "GSE197266_AKI_merge_as_matrix_RNA_data.txt.gz",
+    "genes_examined": 500,
+    "cells_in_matrix": 73750,
+    "values_examined": 36875000,
+    "nonzero_values": 2677787,
+    "fractional_values": 2677787,
+    "minimum_positive": 0.521279818944035,
+    "maximum": 6.53191831883865,
+    "sampled_converted_matrix_equals_floor_of_source": true,
+    "sampled_converted_matrix_equals_original_source": false,
+    "conclusion": "Submitted source is not raw integer UMI counts; historical integer conversion is invalid for count-based pseudobulk inference"
+  },
+  {
+    "file": "GSE197266_Ctrl_merge_as_matrix_RNA_data.txt.gz",
+    "genes_examined": 500,
+    "cells_in_matrix": 7633,
+    "values_examined": 3816500,
+    "nonzero_values": 326285,
+    "fractional_values": 326285,
+    "minimum_positive": 0.527867730462652,
+    "maximum": 5.42619912679143,
+    "sampled_converted_matrix_equals_floor_of_source": true,
+    "sampled_converted_matrix_equals_original_source": false,
+    "conclusion": "Submitted source is not raw integer UMI counts; historical integer conversion is invalid for count-based pseudobulk inference"
+  }
+]

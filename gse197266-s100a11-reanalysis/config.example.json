@@ -1,0 +1,26 @@
+{
+  "output_dir": "work/corrected_analysis",
+  "cellranger_root": "work/cellranger",
+  "alignment": {
+    "executable": "cellranger",
+    "required_version": "5.0.1",
+    "transcriptome": null,
+    "reference_fasta_sha256": null,
+    "reference_gtf_sha256": null,
+    "reference_label": null,
+    "read_roles_checked": false,
+    "cores": 16,
+    "memory_gb": 64
+  },
+  "qc": {
+    "min_genes": 300,
+    "min_umi": 500,
+    "max_mito_percent": 20,
+    "max_genes": null,
+    "max_umi": null
+  },
+  "doublets": {"policy": "remove", "expected_rate": 0.06, "n_pcs": 30, "seed": 123},
+  "annotation": {"pt_kidney_clusters": [], "injury_pt_clusters": []},
+  "pseudobulk": {"gene": "S100a11", "models": ["CP", "FA", "IRI", "SO"], "control": "Control", "min_cells_per_state": 20, "min_pairs_per_model": 2},
+  "rscript": "Rscript"
+}

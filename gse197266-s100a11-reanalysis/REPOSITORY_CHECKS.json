@@ -1,0 +1,16 @@
+{
+  "packaged_on": "2026-12-02",
+  "local_static_checks": "PASS",
+  "local_integrity_test_methods": 4,
+  "local_integrity_tests_with_Rscript": "PASS",
+  "workflow_YAML_and_read_only_permissions": "PASS",
+  "local_document_links": "PASS",
+  "scan_for_private_workstation_paths_and_common_secret_patterns": "no matches",
+  "included_FASTQ_or_large_matrix_objects": false,
+  "included_invalid_historical_inferential_outputs": false,
+  "clean_dependency_range_installation": "NOT_TESTED",
+  "GitHub_hosted_CI": "NOT_RUN",
+  "corrected_real_data_analysis": "NOT_RUN",
+  "public_upload": "NOT_PERFORMED",
+  "software_license": "NOT_SELECTED_BY_OWNER"
+}

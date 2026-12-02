@@ -1,0 +1,9 @@
+options(repos=c(CRAN='https://cloud.r-project.org'))
+cran<-c('jsonlite','statmod','BiocManager')
+missing<-cran[!vapply(cran,requireNamespace,logical(1),quietly=TRUE)]
+if(length(missing))install.packages(missing)
+bioc<-c('edgeR','limma')
+missing<-bioc[!vapply(bioc,requireNamespace,logical(1),quietly=TRUE)]
+if(length(missing))BiocManager::install(missing,ask=FALSE,update=FALSE)
+stopifnot(all(vapply(c(cran,bioc),requireNamespace,logical(1),quietly=TRUE)))
+sessionInfo()

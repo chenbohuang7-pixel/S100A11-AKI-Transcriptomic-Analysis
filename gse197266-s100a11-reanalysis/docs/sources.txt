@@ -1,0 +1,10 @@
+GEO/SRA sample mapping: GSE197266 / PRJNA799138, retrieved 2026-12-02.
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE197266
+https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM5911966
+https://www.ebi.ac.uk/ena/portal/api/filereport?accession=PRJNA799138&result=read_run&format=tsv
+https://scanpy.readthedocs.io/en/stable/api/generated/scanpy.pp.highly_variable_genes.html
+https://github.com/AllonKleinLab/scrublet
+https://bioconductor.org/packages/release/bioc/vignettes/edgeR/inst/doc/edgeRUsersGuide.pdf
+https://www.10xgenomics.com/support/software/cell-ranger/7.2/analysis/running-pipelines/cr-gex-count
+Cell Ranger runner specifically requires GEO-recorded 5.0.1, not the latest CLI.
+Exact original reference release and GTF were not established; provide actual reference provenance.

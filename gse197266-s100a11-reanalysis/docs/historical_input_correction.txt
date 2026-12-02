@@ -1,0 +1,34 @@
+2026-12-02 — SOURCE DATA AUDIT: PREVIOUS COUNT-BASED RESULTS INVALID
+
+The GEO supplementary files named RNA_data.txt.gz are normalized expression,
+not raw integer UMI counts. GEO sample records explicitly describe LogNormalize.
+An audit of the first 500 gene rows in each file found that every nonzero value
+examined was fractional (2,677,787 AKI values and 326,285 Control values).
+The historical conversion script cast those values directly to int32. A sampled
+comparison confirms that the stored integer matrix equals floor(source values),
+not the original source values. Thus the apparent integrality of the stored
+H5AD/NPZ/pseudobulk data did not establish raw-count provenance.
+
+Consequences:
+- Prior DESeq2/edgeR count-model P values, FDRs, fold-change estimates and related
+  manuscript/reviewer claims are not valid raw-UMI pseudobulk evidence.
+- Previous pseudobulk figures and packages must not be used for submission.
+- QC total counts and mt percentages computed after this cast also need to be
+  recalculated from genuine raw counts; original cluster labels need reassessment.
+- The previously stated reproduction checks only reproduced the same invalid
+  input, and therefore did not validate scientific suitability.
+- Do not exponentiate, round or rescale LogNormalize values to fabricate raw UMI
+  counts; the required per-cell raw library totals have not been established.
+
+Corrective path: fetch the 12 verified SRA/ENA paired-end runs, run Cell Ranger
+using an explicitly documented GRCm38 reference and software version, obtain
+genuine UMI matrices, then redo QC, doublet handling, cell-type annotation,
+PT selection, PT clustering and pseudobulk statistics.
+
+Evidence: reference/SOURCE_MATRIX_VALUE_AUDIT.json, code/05_audit_matrix_values.py,
+saved GEO sample records in metadata/. Original conversion code is retained only
+for audit, not as a valid raw-count preprocessing procedure.
+
+No new FASTQ alignment or corrected differential-expression results have been
+produced in this release. The downloaded ENA metadata lists approximately
+291.5 GB of compressed FASTQ data, excluding references and analysis outputs.
